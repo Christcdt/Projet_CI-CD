@@ -7,7 +7,7 @@ on:
 
 permissions:
   contents: read
-  packages: write          
+  packages: write
 
 jobs:
   release:
@@ -34,6 +34,7 @@ jobs:
 
       - name: Définir le nom de l'image
         id: meta
+        # On force TOUT en minuscules avec ${GITHUB_REPOSITORY,,}
         run: echo "image=ghcr.io/${GITHUB_REPOSITORY,,}:${GITHUB_REF_NAME}" >> "$GITHUB_OUTPUT"
 
       - name: Login to GHCR
@@ -50,4 +51,4 @@ jobs:
           push: true
           tags: |
             ${{ steps.meta.outputs.image }}
-            ghcr.io/${{ github.repository }}:latest
+            ghcr.io/${GITHUB_REPOSITORY,,}:latest
