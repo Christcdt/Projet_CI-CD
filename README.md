@@ -1,5 +1,8 @@
 # Projet CI/CD - Application Node.js Dockerisée
 
+## Lien vers le projet :
+https://projet-ci-cd.fly.dev/
+
 ## 1. Objectif du projet
 Ce projet met en place une chaîne CI/CD complète pour automatiser la validation, la construction et le déploiement d'une application web conteneurisée (Node.js/Express). L'application expose une route principale (`/`) et une route de santé (`/health`).
 
