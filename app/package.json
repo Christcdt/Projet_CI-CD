@@ -1,0 +1,17 @@
+{
+  "name": "mon-app-ci-cd",
+  "version": "1.0.0",
+  "description": "Application pour le projet CI/CD",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.19.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}

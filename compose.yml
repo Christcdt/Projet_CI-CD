@@ -1,0 +1,27 @@
+version: "3.8"
+
+services:
+  app:
+    image: ${IMAGE}
+    ports:
+      - "80:3000"
+    secrets:
+      - source: app_env
+        target: /app/.env
+    deploy:
+      replicas: 3
+      update_config:
+        parallelism: 1
+        order: start-first
+        monitor: 30s
+        failure_action: rollback
+      rollback_config:
+        parallelism: 1
+        order: stop-first
+      restart_policy:
+        condition: on-failure
+
+secrets:
+  app_env:
+    external: true
+    name: ${APP_ENV_SECRET}
