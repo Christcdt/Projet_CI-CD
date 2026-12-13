@@ -1,5 +1,5 @@
 app = "projet-ci-cd"
-primary_region = "cdg"
+primary_region = "fra"
 
 [build]
   dockerfile = "Dockerfile"
