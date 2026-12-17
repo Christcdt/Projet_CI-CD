@@ -4,7 +4,7 @@ const app = express();
 app.get('/', (req, res) => {
   res.status(200).send(`<!DOCTYPE html>
 <html lang="fr">
-<head>
+<head >
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hello CI/CD!</title>
