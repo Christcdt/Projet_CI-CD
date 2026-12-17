@@ -5,7 +5,8 @@ describe('GET /', () => {
   it('retourne 200 et le bon message', async () => {
     const res = await request(app).get('/');
     expect(res.statusCode).toBe(200);
-    expect(res.text).toBe('Hello CI/CD!');
+    expect(res.headers['content-type']).toMatch(/html/);
+    expect(res.text).toContain('Hello CI/CD!');
   });
 });
 
